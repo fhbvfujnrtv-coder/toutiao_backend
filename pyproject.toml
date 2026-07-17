@@ -1,0 +1,10 @@
+[project]
+name = "toutiao-backend"
+version = "0.1.0"
+requires-python = ">=3.13"
+dependencies = [
+    "booktype>=1.5",
+    "exception>=0.1.0",
+    "item>=0.0.3",
+    "passlib>=1.7.4",
+]
